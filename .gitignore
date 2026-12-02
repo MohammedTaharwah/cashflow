@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.exe
+*.blockmap
+*.key
+*.pem
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.cflic
+.env
+.env.*
